@@ -53,7 +53,6 @@ export default function RootLayout() {
           <Stack.Screen name="login" options={{ headerShown: false }} />
           <Stack.Screen name="detail" options={{ title: '옷 상세' }} />
           <Stack.Screen name="edit" options={{ title: '옷 수정' }} />
-          <Stack.Screen name="modal" options={{ presentation: 'modal', title: '안내' }} />
         </Stack>
         <StatusBar style="auto" />
       </ThemeProvider>
